@@ -1,0 +1,6 @@
+def main() -> int {
+    x = (2, 3);
+    y = x.0;
+    z = x.1;
+    return (y + z);
+}

@@ -1,0 +1,27 @@
+def factorial(n: int) -> int {
+	if (n == 0) {
+		return 1;
+	} else {
+		return (n * factorial((n - 1)));
+	}
+}
+
+def foo(n: int, m: int) -> (int, int) {
+	x : int = (factorial(n) + factorial(m));
+	y : int = factorial((n + m));
+	return (x, y);
+}
+
+def main() -> int {
+	r : ref<int> = ref(0);
+	(x, y) : (int, int) = foo(3, 4);
+	(z, _) = foo(4, 5);
+	z = -123;
+	r <- (z * (y - x));
+	if ((!r < 0) or (not (!r > 0))) {
+		return !r;
+	} else if ((!r > 0) and (!r < 0)) {
+		return 2;
+	}
+	return !r;
+}

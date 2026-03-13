@@ -1,0 +1,5 @@
+def main() -> int {
+    (x, Y) = (3, (4, []));
+    (y, (z, w)) = Y;
+    return 0;
+}

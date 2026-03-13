@@ -1,0 +1,5 @@
+def main() -> int {
+    e0: [int] = [];
+    e1: [ref<int>] = [];
+    return 0;
+}

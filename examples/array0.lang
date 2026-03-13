@@ -1,0 +1,35 @@
+def sum(xs: [int], n: int) -> int {
+    a = 0;
+    i = 0;
+    while (i < n) {
+        a = (a + xs[i]);
+        i = (i + 1);
+    }
+    return a;
+}
+
+def is_equal(xs: [int], ys: [int], n: int) -> int {
+    i = 0;
+    while (i < n) {
+        if (xs[i] != ys[i]) {
+            return 0;
+        }
+        i = (i + 1);
+    }
+    return 1;
+}
+
+def make_evens(n: int) -> [int] {
+    xs = [0; n];
+    i = 0;
+    while (i < n) {
+        xs[i] <- ((i + 1) * 2);
+        i = (i + 1);
+    }
+    return xs;
+}
+
+def main() -> int {
+    xs = make_evens(5);
+    return (sum(xs, 5) == sum([2, 4, 6, 8, 10], 5));
+}

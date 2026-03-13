@@ -1,0 +1,25 @@
+def square(n: int) -> int {
+    return (n * n);
+}
+
+def factorial(n: int, acc: int) -> int {
+    if (n <= 0) {
+        return acc;
+    }
+    return factorial((n - 1), (n * acc));
+}
+
+def map(n: int, M: int) -> (int, int) {
+    row = (n / M);
+    col = (n % M);
+    return (row, col);
+}
+
+def main() -> int {
+    x = square(3);
+    x = (x - 2);
+    y = factorial(x, 1);
+    M = 4;
+    (r, c) = map(17, M);
+    return ((r * M) + c);
+}

@@ -1,0 +1,32 @@
+def abs(n: int) -> int {
+    if (n < 0) {
+        return (-n);
+    }
+    return n;
+}
+
+def sqrt(n: int) -> int {
+    if (n <= 0) {
+        return 0;
+    }
+    g = 1;
+    r = (n - (g * g));
+    while (r > 0) {
+        g = (g + 1);
+        r = (n - (g * g));
+    }
+    r = abs(r);
+    if (r == 0) {
+        return g;
+    }
+    g_pre = (g - 1);
+    r_pre = (n - (g_pre * g_pre));
+    if (r_pre < r) {
+        return g_pre;
+    }
+    return g;
+}
+
+def main() -> int {
+    return sqrt(54);
+}

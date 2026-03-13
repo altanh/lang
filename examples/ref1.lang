@@ -1,0 +1,9 @@
+def main() -> int {
+    r: ref<int> = ref(10);
+    s: ref<int> = ref(20);
+    rr: ref<ref<int>> = ref(r);
+    !rr <- 5;
+    rr <- s;
+    !rr <- 4;
+    return (!r + !!rr);
+}

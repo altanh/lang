@@ -1,0 +1,9 @@
+def foo(r: ref<int>) {
+    r <- 420;
+}
+
+def main() -> int {
+    r = ref(10);
+    foo(r);
+    return !r;
+}

@@ -1,0 +1,5 @@
+def main() -> int {
+    c = 0;
+    x = if c then 2 else 3;
+    return x;
+}

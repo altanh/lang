@@ -1,0 +1,26 @@
+def deref_array(xs: [ref<int>], n: int) -> [int] {
+    r = [0; n];
+    i = 0;
+    while (i < n) {
+        r[i] <- !xs[i];
+        i = (i + 1);
+    }
+    return r;
+}
+
+def sum(xs: [int], n: int) -> int {
+    a = 0;
+    i = 0;
+    while (i < n) {
+        a = (a + xs[i]);
+        i = (i + 1);
+    }
+    return a;
+}
+
+def main() -> int {
+    N = 5;
+    xs = [ref(2); N];
+    xs[0] <- ref(5);
+    return sum(deref_array(xs, N), N);
+}
